@@ -27,10 +27,10 @@
     "lib"
   ],
   "scripts": {
-    "build": "pnpm gen-presets && unbuild",
-    "dev": "pnpm -C playground dev",
-    "dev:build": "pnpm -C playground build",
-    "dev:start": "node playground/.output/server/index.mjs",
+    "build": "node init && pnpm gen-presets && unbuild",
+    "dev": "node init && pnpm -C playground dev",
+    "dev:build": "node init && pnpm -C playground build",
+    "dev:start": "node init && node playground/.output/server/index.mjs",
     "gen-mirror": "pnpm jiti scripts/gen-mirror.ts",
     "gen-node-compat": "pnpm node-ts scripts/gen-node-compat.ts",
     "gen-presets": "pnpm jiti scripts/gen-presets.ts",

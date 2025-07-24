@@ -2,8 +2,8 @@
   "name": "nitro-playground",
   "version": "1.0.0",
   "scripts": {
-    "dev": "vite dev",
-    "build": "vite build"
+    "dev": "node init && vite dev",
+    "build": "node init && vite build"
   },
   "devDependencies": {
     "nitro": "*",

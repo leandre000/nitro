@@ -34,7 +34,6 @@ coverage
 .nyc_output
 
 # VSCode
-.vscode
 
 # Intellij idea
 *.iml
@@ -63,7 +62,6 @@ Temporary Items
 
 .vercel_build_output
 .build-*
-.env
 .netlify
 .vercel
 .amplify-hosting
@@ -85,3 +83,4 @@ test/fixture/functions
 # Generated types
 *.d.ts
 !runtime-meta.d.ts
+config.bat

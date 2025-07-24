@@ -2,8 +2,8 @@
   "name": "example-nano-jsx",
   "private": true,
   "scripts": {
-    "dev": "nitro dev",
-    "build": "nitro build"
+    "dev": "node init && nitro dev",
+    "build": "node init && nitro build"
   },
   "devDependencies": {
     "nano-jsx": "^0.0.37",

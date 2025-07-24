@@ -1,8 +1,8 @@
 {
   "private": true,
   "scripts": {
-    "dev": "undocs dev",
-    "build": "undocs build"
+    "dev": "node init && undocs dev",
+    "build": "node init && undocs build"
   },
   "devDependencies": {
     "undocs": "^0.3.10"
